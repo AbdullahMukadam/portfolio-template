@@ -31,9 +31,9 @@ const Skills: React.FC = () => {
         <div className="mb-8 md:mb-0">
           <motion.div 
             initial={{ width: 0, opacity: 0 }}
-            whileInView={{ width: "auto", opacity: 1 }}
+            whileInView={{ width:"190px", opacity: 1 }}
             viewport={{ once: true }}
-            className="flex items-center gap-2 mb-6 md:mb-8 border border-gray-700 w-fit px-4 py-2 md:px-5 md:py-2 rounded-full text-[10px] font-bold uppercase tracking-widest text-white whitespace-nowrap overflow-hidden"
+            className="flex items-center gap-2 mb-6 md:mb-8 border border-gray-700 w-[80px] px-4 py-2 md:px-5 md:py-2 rounded-full text-[10px] font-bold uppercase tracking-widest text-white whitespace-nowrap overflow-hidden"
           >
             <ArrowDown className="w-3 h-3" />
             Why Choose me
